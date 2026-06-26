@@ -1,46 +1,50 @@
-# Nomad
+# Nómada
 
 > *"La ciudad me ahoga. Las carreteras me liberan. Mi familia lo es todo."*
 
-El **Nomad** pertenece a uno de los clanes nómadas que recorren los Badlands de América. Son mecánicos, conductores, guerreros y exploradores. Su familia no es de sangre — es de elección y lealtad.
+Los nómadas son, en su mayoría, antiguos empleados corporativos de baja estofa que fueron despedidos y expulsados de su hogar y ahora vagan las carreteras como refugiados y expatriados. Ya que la vida en la carretera es dura, **mantienen fuertes lazos familiares**; si un nómada está en problemas, puede contar con la ayuda incondicional del resto de miembros de su familia o clan.
 
 ---
 
-## Habilidad especial: Moto
+## Habilidad especial: Motor
 
-El Nomad domina los vehículos como nadie. Con Moto puede:
+La aptitud de rol del nómada es **Motor**. Formar parte de una familia nómada significa pasar la vida en el asiento del conductor y bajo el capó.
 
-- **Conducir en condiciones imposibles** sin tirada o con bonificación
-- **Combatir desde vehículos** sin penalización
-- **Reparar y mantener** su vehículo con recursos mínimos
-- **Conocer las rutas** — carreteras secundarias, puntos de control evitables, escondites en los Badlands
-- **Llamar a su clan** en situaciones de emergencia (según nivel)
+Un nómada **añade su nivel de Motor** a cualquier tirada que lleve a cabo de:
+- Conducir vehículo terrestre
+- Mecánica de vehículos terrestres / acuáticos / aéreos
+- Pilotar vehículo acuático o aéreo
+
+Cada vez que un nómada aumenta su valor de Motor, puede elegir:
+- **Añadir un vehículo** de serie (igual o inferior a su nivel de Motor) a la reserva familiar disponible
+- **Mejorar** uno de sus vehículos actuales
+
+> Básicamente, eres **Mad Max y Toretto juntos**. La familia y los coches, primero.
 
 ---
 
 ## Rol en la party
 
-El Nomad es el conductor, el explorador y el que conoce los Badlands. Cuando el grupo necesita moverse rápido, escapar de la ciudad o atravesar territorio peligroso, el Nomad es indispensable. También suele ser mecánico del grupo.
+El Nómada es el conductor, el explorador y el que conoce los Badlands. Cuando el grupo necesita moverse rápido, escapar de la ciudad o atravesar territorio peligroso, el Nómada es indispensable. También suele ser el mecánico del grupo.
 
 ---
 
 ## Skills clave
 
-- Moto (habilidad de rol)
+- Motor (habilidad de rol)
 - Drive Land Vehicle
 - Land Vehicle Tech
-- Athletics
-- Wilderness Survival
+- Athletics / Wilderness Survival
 - Shoulder Arms
 
 ---
 
 ## Equipo típico
 
-**Su vehículo** (modificado y querido como un hijo), rifle o escopeta, herramientas de mecánico, mapa de las rutas de los Badlands. Algunos Nomads tienen motos blindadas con sistemas de armas integrados.
+**Su vehículo** (modificado y querido como un hijo), rifle o escopeta, herramientas de mecánico, mapa de rutas de los Badlands. Algunos Nómadas tienen motos blindadas con sistemas de armas integrados.
 
 ---
 
 ## Los clanes
 
-Los grandes clanes Nómadas de América incluyen a los **Aldecaldos**, los **Jodes** y docenas de clanes menores. Cada clan tiene su territorio, su código de honor y sus enemigos. Un Nomad sin clan es un alma perdida — y noctambulos y Fixers lo saben y lo explotan.
+Los grandes clanes Nómadas incluyen a los **Aldecaldos**, los **Jodes** y docenas de clanes menores. Cada clan tiene su territorio, su código de honor y sus enemigos. Un Nómada sin clan es un alma perdida — y los noctámbulos y Fixers lo saben y lo explotan.

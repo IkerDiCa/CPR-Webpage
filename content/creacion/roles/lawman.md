@@ -1,41 +1,45 @@
-# Lawman
+# Policía (Lawman)
 
 > *"La ley en Night City es flexible. Pero yo no lo soy."*
 
-El **Lawman** es el agente de la ley — o ex-agente. Policía, detective privado, agente corporativo de seguridad. Alguien que conoce el sistema desde dentro, para bien o para mal.
+Los policías (Cop en inglés) pueden variar desde simples gendarmes hasta detectives privados, tropas de asalto o agentes gubernamentales. Como figuras de autoridad, tienen la capacidad de **intimidar o controlar a los demás** a través de su posición como agentes de la ley.
 
 ---
 
-## Habilidad especial: Backup
+## Habilidad especial: Apoyo
 
-El Lawman puede **llamar refuerzos** de su organización (si aún está activo) o de sus contactos en el cuerpo. También tiene acceso a recursos policiales:
+La aptitud **Apoyo** permite al policía **pedir refuerzos** de su organización.
 
-- **Registros criminales** y bases de datos
-- **Refuerzos tácticos** (drones, unidades de respaldo) según nivel de Backup
-- **Autoridad legal** para detener, interrogar y acceder a zonas restringidas
-- **Información privilegiada** sobre operaciones en curso
+### Cómo funciona
 
-La cantidad de apoyo depende del nivel de Backup y de cuánto confía todavía la organización en él.
+Cuando estás en peligro, puedes pedir el Apoyo de un grupo de tu nivel actual o inferior:
+
+1. Con una **acción**, intentas una tirada **igual o inferior a tu nivel de Apoyo en 1d10** para que alguien responda.
+2. Si alguien responde, tiras **1d6** para saber en cuántos **asaltos** llegarán los refuerzos.
+3. Si sacas un **6** en esa tirada, en lugar de los refuerzos típicos, llegan del **nivel siguiente** (o dos grupos si tienes nivel 10).
+4. Si nadie responde, puedes intentarlo de nuevo el turno siguiente.
+
+> ⚠️ Si **abusas** de esta habilidad, tu jefe te echará del cuerpo o te multará. Básicamente puedes **invocar NPCs** que ayuden en tiroteos.
+
+Los refuerzos están armados y blindados según el rango del policía. A medida que sube de nivel, puede ser ascendido o reclutado por otras agencias del orden.
 
 ---
 
 ## Rol en la party
 
-El Lawman aporta acceso a información y recursos institucionales. Puede conseguir permisos, información de antecedentes y en momentos críticos, refuerzos armados. También suele ser buen combatiente — la policía de Night City no es precisamente pacifista.
+El Policía aporta acceso a información institucional y refuerzos en momentos críticos. También suele ser buen combatiente — la policía de Night City no es precisamente pacifista.
 
 ---
 
 ## Skills clave
 
-- Backup (habilidad de rol)
+- Apoyo (habilidad de rol)
 - Handgun / Shoulder Arms
-- Criminology
-- Interrogation
-- Deduction
-- Streetwise
+- Criminology / Deduction
+- Interrogation / Streetwise
 
 ---
 
 ## Equipo típico
 
-Placa (real o falsa), pistola reglamentaria, chaleco antibalas, esposas, escáner forense portátil. Los Lawman con recursos pueden tener acceso a vehículos policiales o armería.
+Placa (real o falsa), pistola reglamentaria, chaleco antibalas, esposas, escáner forense portátil. Los Policías con recursos pueden tener acceso a vehículos policiales o armería corporativa.

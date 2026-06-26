@@ -1,38 +1,38 @@
-# Fixer
+# Fixer (Arreglador)
 
 > *"¿Necesitas algo? Conozco a alguien. Siempre conozco a alguien."*
 
-El **Fixer** es el intermediario de Night City. Conecta a gente que necesita trabajos con gente que puede hacerlos. Negocia, trafca información, mueve mercancía y consigue lo que nadie más puede conseguir — por un precio.
+Un arreglador es un traficante de poder de la Calle, un hombre cuya misión es **hacer que pasen cosas** en la ciénaga semilegal que es el mundo de Cyberpunk. Necesita conocer a mucha gente y tener un montón de información; así puede reunir el talento y los recursos apropiados para conseguir algo, ya sea organizar una red de distribución de drogas, o formar un equipo de operaciones negras.
 
 ---
 
-## Habilidad especial: Operator
+## Habilidad especial: Gestión
 
-El Fixer tiene una **red de contactos** incomparable. Con Operator puede:
+Los arregladores saben cómo conseguir artículos del mercado negro y son expertos en navegar por las complejas costumbres sociales de la calle, donde se mezclan cientos de culturas y niveles económicos.
 
-- **Conseguir trabajos** — misiones, contratos y encargos para el grupo
-- **Obtener materiales** fuera del mercado legal (armas, drogas, documentación falsa...)
-- **Vender** equipamiento recuperado a precios mucho mejores
-- **Conseguir información** sobre personas, organizaciones y lugares
-- **Mediar** en negociaciones entre facciones hostiles
+La aptitud **Gestión** se divide en:
 
-Su nivel de Operator determina qué tan buena es su red y qué tan imposibles son las cosas que puede conseguir.
+| Sub-aptitud | Descripción |
+|-------------|-------------|
+| **Contactos** | A quién puede recurrir el arreglador para conseguir mercancías, favores o información. Seguirá teniendo que pagar por ellos. |
+| **Alcance** | Categoría de precio más alta de artículos que puede conseguir. A mayor nivel, puede organizar un **mercado nocturno** con todas las categorías disponibles temporalmente. |
+| **Regatear** | Capacidad para llegar a un acuerdo favorable en cualquier negociación. |
+| **Armonizar** | Capacidad de integrarse en las múltiples culturas dentro y fuera de la calle; conocer el lenguaje, los códigos sociales y los signos de estatus de cada grupo. |
 
 ---
 
 ## Rol en la party
 
-El Fixer es el nexo entre el grupo y el mundo. Consigue los trabajos, negocia las condiciones y se asegura de que cobren. Es el que sabe a quién llamar cuando hay un problema — y el que sabe a quién evitar.
+El Fixer consigue los trabajos, negocia las condiciones y se asegura de que cobren. Es el que sabe a quién llamar cuando hay un problema — y el que sabe a quién evitar. Sin él, el equipo trabaja en el vacío.
 
 ---
 
 ## Skills clave
 
-- Operator (habilidad de rol)
+- Gestión (habilidad de rol)
 - Streetwise
-- Trading
+- Trading / Bribery
 - Persuasion
-- Bribery
 - Human Perception
 
 ---

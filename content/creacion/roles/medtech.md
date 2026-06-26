@@ -1,48 +1,48 @@
-# Medtech
+# Tecnomédico (Medtech)
 
 > *"No preguntes de dónde saco los órganos. Pregunta si te los pongo bien."*
 
-El **Medtech** es el médico de Night City — licenciado o no. Trauma Team cobra 3.000 EB por una extracción. El Medtech del grupo lo hace por una fracción del precio y sin preguntas.
+Un Tecnomédico es un tipo de Técnico que se ha especializado en la medicina y la mecánica. En la jerga de la calle se les conoce como **Matasanos**, pues es un cirujano especializado en ciberequipo ilegal. En la Era del Rojo, son tanto médicos como mecánicos, cuidando de personas que a menudo son **más máquinas que humanos**.
 
 ---
 
-## Habilidad especial: Medicine
+## Habilidad especial: Medicina
 
-El Medtech puede realizar procedimientos médicos muy por encima de lo que otros personajes pueden intentar:
+La aptitud **Medicina** permite al tecnomédico mantener viva a la gente que debería estar muerta.
 
-- **Estabilizar** a personajes moribundos en campo
-- **Cirugía** — curar heridas graves, extraer balas, salvar vidas
-- **Instalar cibernética** con mayor seguridad y menor pérdida de Humanidad
-- **Fabricar fármacos** y estimulantes
+Cada vez que aumenta su valor de Medicina, elige una de las tres especialidades médicas y asigna un punto:
 
-**Fórmula:** 1d10 + TECH + Paramédico/Medicine vs. DV según gravedad
+### ▶ Cirugía
+- Por cada punto asignado, obtiene **2 puntos** en la habilidad Cirugía (máx. 10)
+- Cirugía es la habilidad de TECH para tratar heridas críticas graves e implantar ciberequipo
+- **Solo disponible para tecnomédicos** a través de esta especialidad
 
-### DVs médicos de referencia
-| Situación | DV |
-|-----------|----|
-| Primeros auxilios básicos | 10 |
-| Estabilizar a un moribundo | 15 |
-| Cirugía compleja | 17 |
-| Instalar cibernética | 15–20 |
+### ▶ Tecnología médica (Farmacéutica)
+- Por cada punto, obtiene **1 punto** en Tecnología médica (máx. 10)
+- Se usa para manejar, comprender y reparar maquinaria médica
+- Máximo **5 puntos** en esta especialidad
+
+### ▶ Tecnología médica (Manejo de criosistemas)
+- Máximo **5 puntos** en esta especialidad
+- Permite **criogenizar a compañeros** para evitar su muerte inminente mientras se busca atención médica
 
 ---
 
 ## Rol en la party
 
-El Medtech mantiene al equipo con vida. Antes del combate prepara estímulos; durante el combate estabiliza caídos; después remienda heridas. También puede ser el especialista en cibernética del grupo.
+El Tecnomédico mantiene al equipo con vida. Antes del combate prepara estímulos; durante el combate estabiliza caídos; después remienda heridas y realiza cirugías de campo. También es el especialista en ciberequipo del grupo — el equivalente a un Ripperdoc privado.
 
 ---
 
 ## Skills clave
 
-- Paramedic
-- Medicine (habilidad de rol)
+- Medicina (habilidad de rol)
+- Paramedic / First Aid
 - Cybertech
-- First Aid
 - Deduction
 
 ---
 
 ## Equipo típico
 
-Maletín médico, Medscanner (escáner de signos vitales), suministros quirúrgicos, fármacos varios (anestesia, estimulantes, coagulantes). Pistola como sidearm — prefiere no usarla.
+Maletín médico, **Medscanner** (escáner de signos vitales), suministros quirúrgicos, fármacos (anestesia, estimulantes, coagulantes), **criokit** para emergencias. Pistola como sidearm — prefiere no usarla.
