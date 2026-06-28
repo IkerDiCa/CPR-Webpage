@@ -2,4 +2,4 @@ node_modules
 .next
 .env
 .env.local
-public/uploads
+# public/uploads — incluido en el repo para que Vercel sirva las imágenes
