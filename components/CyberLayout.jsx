@@ -1,6 +1,105 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { useRouter } from 'next/router';
 import Link from 'next/link';
+
+function NetworkCanvas() {
+  const canvasRef = useRef(null);
+
+  useEffect(() => {
+    const canvas = canvasRef.current;
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+
+    const resize = () => {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    };
+    resize();
+    window.addEventListener('resize', resize);
+
+    const nodes = Array.from({ length: 38 }, () => ({
+      x: Math.random() * window.innerWidth,
+      y: Math.random() * window.innerHeight,
+      vx: (Math.random() - 0.5) * 0.22,
+      vy: (Math.random() - 0.5) * 0.22,
+      color: Math.random() > 0.35 ? '#00ffff' : '#ff006e',
+      size: Math.random() * 1.4 + 0.6,
+      pulse: Math.random() * Math.PI * 2,
+      pulseSpeed: 0.015 + Math.random() * 0.02,
+    }));
+
+    let animId;
+    const draw = () => {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      nodes.forEach(n => {
+        n.x += n.vx;
+        n.y += n.vy;
+        n.pulse += n.pulseSpeed;
+        if (n.x < 0 || n.x > canvas.width)  n.vx *= -1;
+        if (n.y < 0 || n.y > canvas.height) n.vy *= -1;
+      });
+
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const dx = nodes[i].x - nodes[j].x;
+          const dy = nodes[i].y - nodes[j].y;
+          const dist = Math.sqrt(dx * dx + dy * dy);
+          if (dist < 140) {
+            const pulse = (Math.sin(nodes[i].pulse) + 1) / 2;
+            const alpha = (1 - dist / 140) * 0.28 * (0.65 + pulse * 0.35);
+            const isC = nodes[i].color === '#00ffff';
+            ctx.beginPath();
+            ctx.moveTo(nodes[i].x, nodes[i].y);
+            ctx.lineTo(nodes[j].x, nodes[j].y);
+            ctx.strokeStyle = isC ? `rgba(0,255,255,${alpha})` : `rgba(255,0,110,${alpha})`;
+            ctx.lineWidth = 0.5;
+            ctx.stroke();
+          }
+        }
+      }
+
+      nodes.forEach(n => {
+        const pulse = (Math.sin(n.pulse) + 1) / 2;
+        const glowSize = n.size * (1.3 + pulse * 1.2);
+        const isC = n.color === '#00ffff';
+        ctx.beginPath();
+        ctx.arc(n.x, n.y, glowSize, 0, Math.PI * 2);
+        const grd = ctx.createRadialGradient(n.x, n.y, 0, n.x, n.y, glowSize);
+        grd.addColorStop(0, isC ? `rgba(0,255,255,${0.7 + pulse * 0.3})` : `rgba(255,0,110,${0.7 + pulse * 0.3})`);
+        grd.addColorStop(1, 'rgba(0,0,0,0)');
+        ctx.fillStyle = grd;
+        ctx.fill();
+
+        ctx.beginPath();
+        ctx.arc(n.x, n.y, n.size * 0.45, 0, Math.PI * 2);
+        ctx.fillStyle = isC ? 'rgba(180,255,255,0.85)' : 'rgba(255,160,200,0.85)';
+        ctx.fill();
+      });
+
+      animId = requestAnimationFrame(draw);
+    };
+
+    draw();
+    return () => {
+      cancelAnimationFrame(animId);
+      window.removeEventListener('resize', resize);
+    };
+  }, []);
+
+  return (
+    <canvas
+      ref={canvasRef}
+      style={{
+        position: 'fixed', inset: 0,
+        width: '100%', height: '100%',
+        opacity: 0.18,
+        zIndex: 0,
+        pointerEvents: 'none',
+      }}
+    />
+  );
+}
 
 const NAV_ITEMS = [
   { href: '/wiki',             label: 'HUB',          icon: '⬡', color: '#00ffff', glow: '0 0 8px #00ffff, 0 0 16px rgba(0,255,255,0.5)' },
@@ -34,6 +133,7 @@ export default function CyberLayout({ children, user }) {
 
   return (
     <div style={{ minHeight: '100vh', position: 'relative', zIndex: 1 }}>
+      <NetworkCanvas />
 
       {/* ── TOP NAV ─────────────────────────────────────────────────────── */}
       <nav style={{

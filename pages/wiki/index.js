@@ -50,25 +50,89 @@ const HUB_CARDS = [
 export default function WikiHub({ user }) {
   return (
     <CyberLayout user={user}>
+      <style>{`
+        .hub-title {
+          position: relative;
+          animation: hub-glitch 9s infinite;
+          text-shadow: 0 0 12px #ff006e, 0 0 30px rgba(255,0,110,0.4), 0 0 60px rgba(255,0,110,0.12);
+        }
+        .hub-title::before,
+        .hub-title::after {
+          content: 'CYBERPUNK';
+          position: absolute;
+          left: 0; right: 0; top: 0;
+          font-family: inherit;
+          font-weight: inherit;
+          letter-spacing: inherit;
+          text-align: center;
+          pointer-events: none;
+          opacity: 0;
+        }
+        .hub-title::before {
+          color: #00ffff;
+          animation: hub-before 9s infinite;
+          clip-path: polygon(0 0, 100% 0, 100% 38%, 0 38%);
+        }
+        .hub-title::after {
+          color: #ffe600;
+          animation: hub-after 9s infinite;
+          clip-path: polygon(0 62%, 100% 62%, 100% 100%, 0 100%);
+        }
+        @keyframes hub-glitch {
+          0%, 83%, 100% { transform: none; filter: none; color: #ff006e; }
+          84%  { transform: translateX(-5px) skewX(-3deg); filter: brightness(1.4); }
+          85%  { transform: translateX(5px)  skewX(3deg); }
+          86%  { transform: translateX(-2px); color: #ffe600; filter: brightness(0.75);
+                 text-shadow: 0 0 12px #ffe600; }
+          87%  { transform: none; color: #ff006e;
+                 text-shadow: 0 0 14px #ff006e, 0 0 35px rgba(255,0,110,0.5); }
+          88%  { transform: translateX(3px); filter: brightness(1.6); }
+          89%  { transform: none; filter: none; }
+        }
+        @keyframes hub-before {
+          0%, 83%, 100% { opacity: 0; transform: none; }
+          84%  { opacity: 0.85; transform: translateX(-9px); }
+          85%  { opacity: 0.55; transform: translateX(9px); }
+          86%  { opacity: 0; }
+          88%  { opacity: 0.5; transform: translateX(-4px); }
+          89%  { opacity: 0; }
+        }
+        @keyframes hub-after {
+          0%, 83%, 100% { opacity: 0; transform: none; }
+          84%  { opacity: 0.7; transform: translateX(8px); }
+          85%  { opacity: 0.45; transform: translateX(-8px); }
+          87%  { opacity: 0; }
+          88%  { opacity: 0.55; transform: translateX(4px); }
+          89%  { opacity: 0; }
+        }
+        .hub-red {
+          animation: hub-red-pulse 4s ease-in-out infinite;
+        }
+        @keyframes hub-red-pulse {
+          0%, 100% { opacity: 0.8; letter-spacing: 0.6em;
+                     text-shadow: 0 0 8px #00ffff, 0 0 20px rgba(0,255,255,0.35); }
+          50%       { opacity: 1; letter-spacing: 0.7em;
+                     text-shadow: 0 0 16px #00ffff, 0 0 45px rgba(0,255,255,0.6), 0 0 80px rgba(0,255,255,0.12); }
+        }
+      `}</style>
+
       {/* Hero */}
       <div style={{ textAlign: 'center', marginBottom: '3rem', paddingTop: '1rem' }}>
-        <div style={{
+        <div className="hub-title" style={{
           fontFamily: 'Orbitron, sans-serif',
           fontSize: 'clamp(2rem, 6vw, 3.5rem)',
           fontWeight: 900,
           color: 'var(--neon-pink)',
-          textShadow: 'var(--glow-pink)',
           letterSpacing: '0.15em',
           lineHeight: 1,
         }}>
           CYBERPUNK
         </div>
-        <div style={{
+        <div className="hub-red" style={{
           fontFamily: 'Orbitron, sans-serif',
           fontSize: 'clamp(1rem, 3vw, 1.5rem)',
           fontWeight: 400,
           color: 'var(--neon-cyan)',
-          textShadow: 'var(--glow-cyan)',
           letterSpacing: '0.6em',
           marginTop: '0.3rem',
         }}>
